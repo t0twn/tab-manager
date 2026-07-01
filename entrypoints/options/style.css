@@ -1,0 +1,166 @@
+body {
+  min-width: 720px;
+}
+
+.settings-shell {
+  width: min(920px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 36px 0 64px;
+}
+
+.settings-shell.loading {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  color: var(--text-muted);
+}
+
+.settings-header,
+.brand,
+.setting-row,
+.panel-heading,
+.list-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.settings-header {
+  margin-bottom: 24px;
+}
+
+.brand {
+  justify-content: flex-start;
+  gap: 14px;
+}
+
+.brand img {
+  width: 48px;
+  height: 48px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 24px;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 16px;
+}
+
+.brand p,
+.panel p,
+.setting-row p {
+  margin-top: 5px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.version,
+.count {
+  border-radius: 999px;
+  padding: 5px 9px;
+  background: var(--surface-muted);
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.error-banner {
+  margin-bottom: 16px;
+  border: 1px solid color-mix(in srgb, var(--danger) 45%, var(--line));
+  border-radius: 10px;
+  padding: 11px 14px;
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.panel {
+  margin-bottom: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.panel-heading {
+  margin-bottom: 16px;
+}
+
+.inline-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.item-list {
+  overflow: hidden;
+  margin-top: 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.list-row {
+  min-height: 58px;
+  gap: 20px;
+  border-bottom: 1px solid var(--line);
+  padding: 10px 12px;
+}
+
+.list-row:last-child {
+  border-bottom: 0;
+}
+
+.list-row code {
+  overflow: hidden;
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.alias-row > div {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+}
+
+.alias-row strong {
+  font-size: 14px;
+}
+
+.alias-row a {
+  overflow: hidden;
+  color: var(--primary);
+  font-size: 12px;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.permission-warning {
+  color: var(--danger);
+  font-size: 11px;
+}
+
+.empty {
+  padding: 22px;
+  color: var(--text-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.explanation ul {
+  margin: 12px 0 0;
+  padding-left: 20px;
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}

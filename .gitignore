@@ -1,0 +1,8 @@
+node_modules/
+.pnpm-store/
+.output/
+.wxt/
+coverage/
+playwright-report/
+test-results/
+.DS_Store
